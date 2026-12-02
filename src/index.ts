@@ -14,7 +14,7 @@ function getExplorer(password: string) {
 			password,
 			explorer: R2Explorer({
 				// Set to false to allow users to upload files
-				readonly: true,
+				readonly: false,
 
 				basicAuth: { username: "admin", password },
 
